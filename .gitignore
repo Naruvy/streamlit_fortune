@@ -1,0 +1,14 @@
+.env
+secrets.toml
+
+# Python 관련
+--pycache_/
+*.pyc
+.python-version
+
+# 맥 시스템 파일
+.DS_Stroe
+
+# IDE 설정
+.vscode/
+.idea/
