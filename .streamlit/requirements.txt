@@ -1,0 +1,6 @@
+# requirements.txt
+
+streamlit
+random
+datetime
+requests
